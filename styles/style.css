@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    color: #00a2c6;
+    justify-content: center;
+}
+
+p{
+    text-align: justify;
+}
+
+footer{
+    padding: 20px;
+    color: white;
+    background-color: #00a2c6;
+    text-align: center;
+    font-weight: bold;
+}
+
+nav a{
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover{
+    font-weight: bold;
+}
+
+.profile header{
+    text-align: center;
+}
+
+.featured-image{
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile img{
+    width: 200px;
+}
+
+.profile section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile table {
+    margin: 0 auto;
+    text-align: left;
+}
+
+.card{
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.jumbotron{
+    font-size: 20px;
+    padding: 60px;
+    background-color: #00c8eb;
+    text-align: center;
+    color: white;
+}
+
+nav ul{
+    padding-inline: 4rem;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+}
+
+nav li{
+    list-style-type: none;
+}
+
+nav{
+    background-color: #00a2c6;
+    padding: 5px;
+    position: sticky;
+    top: 0;
+}
+
+main{
+    padding: 20px;
+    display: flex;
+    gap: 1.5rem;
+}
+
+#content{
+    flex: 5;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+aside {
+    flex: 0 0 280px;
+    align-self: flex-start;
+    position: sticky;
+    top: 60px;
+}
+
+header{
+    display: inline;
+}
+
+@media screen and (max-width: 1200px) {
+    main {
+        flex-flow: column nowrap;
+    }
+    #content {
+        grid-template-columns: 1fr;
+    }
+    main aside {
+        align-self: center;
+        position: static;
+    }
+    nav ul{
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 1201px) {
+    nav{
+        display: none;
+    }
+}
